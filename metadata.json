@@ -1,0 +1,6 @@
+{
+  "name": "Immortal Electronics",
+  "description": "Premium electronics store and professional device repair services in Accra, Ghana",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
